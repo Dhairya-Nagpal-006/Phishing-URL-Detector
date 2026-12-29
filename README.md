@@ -20,7 +20,6 @@ Phishing URL Detector/
 ├── requirements.txt    # Python dependencies
 ├── .gitignore          # Excludes .venv, caches, joblib bundles, and CSV datasets
 └── README.md           # Project documentation
-
 ![alt text](image.png)
 ![alt text](image-1.png)
 ![alt text](image-2.png)
