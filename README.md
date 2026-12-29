@@ -11,7 +11,7 @@ A modular, offline-safe phishing URL detection and threat-auditing application b
 
 ## Project Structure
 
-```text
+
 Phishing URL Detector/
 ├── app.py              # Streamlit threat dashboard, single/bulk scoring, history & export
 ├── features.py         # 15-feature lexical URL extractor & input schema constants
